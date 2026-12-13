@@ -10,21 +10,24 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an undergraduate student in **Biomedical Engineering (Intelligent Medical Engineering)** at the **Southern University of Science and Technology (SUSTech)**. My research interests lie in **medical AI**, **multimodal medical imaging**, **point cloud-guided medical image registration**, **pathology foundation models**, and **contactless physiological sensing**.
+I am an undergraduate student in **Biomedical Engineering (Intelligent Medical Engineering)** at the **Southern University of Science and Technology (SUSTech)**. My research interests focus on **medical imaging and multimodal AI**, **contactless health monitoring**, and **physiological time-series analysis**, including vision–language models, point cloud-guided medical image registration, and pathology foundation models.
 
-My current work focuses on clinically meaningful AI systems that connect model design with deployable medical workflows. I have worked on longitudinal lung CT registration, thyroid ultrasound video diagnosis, cytology/pathology risk stratification, smartphone-based physiological sensing, and full-stack medical review platforms.
+I am currently conducting my undergraduate thesis on vision–language models for joint oral disease diagnosis from panoramic radiographs and intraoral photographs, in collaboration with **ShanghaiTech University**, under the supervision of **Longxi Zhou and Zhiming Cui**. My work connects medical AI model development with reproducible experiments and deployable medical workflows. I have worked on longitudinal lung CT registration, thyroid ultrasound video diagnosis, cytology/pathology risk stratification, smartphone-based physiological sensing, and full-stack medical review platforms.
 
-**Research keywords:** Medical AI / Multimodal Medical Imaging / Medical Image Registration / Point Cloud Analysis / Pathology Foundation Models / Contactless Physiological Sensing / Clinical Decision Support
+**Research keywords:** Vision–Language Models / Multimodal Medical Imaging / Medical Image Registration / Pathology Foundation Models / Contactless Health Monitoring / Physiological Time-Series Analysis
 
 # News
 
+- *2026.12*: Named **SUSTech Student of the Year (2026)**, the sole university-wide recipient, recognizing outstanding all-round achievement.
+- *2026.11*: Received the **University Motto Scholarship — Mingde Series, Grand Prize** at SUSTech.
+- *2026.11*: Received the **BYD Scholarship**, one of **20 university-wide recipients**.
+- *2026.10*: Started my undergraduate thesis on multimodal oral diagnosis with vision–language models, in collaboration with **ShanghaiTech University**.
+- *2026.07*: Started medical imaging research internship at **Heilongjiang Tuomeng Technology Co., Ltd.**, working on point cloud-guided longitudinal lung CT registration for anatomically non-corresponding scenarios.
 - *2026.05*: A first-author paper entitled "Video-level Thyroid Ultrasound Diagnosis via Detection, Self-supervised Representation Learning, and Web-based Visualization" has been released on **ChinaXiv** (**ChinaXiv:202605.00048v1**).
-- *2026*: Started medical imaging research internship at **Heilongjiang Tuomeng Technology Co., Ltd.**, working on point cloud-guided longitudinal lung CT registration for anatomically non-corresponding scenarios.
-- *2026*: Pathology foundation-model manuscript revised and resubmitted to **Modern Pathology** (MODPATH-D-26-00161).
 - *2025.12*: Received the **Zhiren Dean's Award**, the highest honor of Zhiren College, SUSTech.
 - *2025.11*: Received the **First-Class Outstanding Student Scholarship** at SUSTech.
 - *2025.11*: Named **Excellent Student Cadre Model** at SUSTech, among 7 university-wide recipients.
-- *2025.06*: Granted a Chinese invention patent as first student inventor for non-contact SpO2 monitoring based on smartphone DC calibration.
+- *2025.11*: Granted a Chinese invention patent as first student inventor for non-contact SpO2 monitoring based on smartphone DC calibration.
 - *2025*: Paper on smartphone dual-camera blood pressure screening accepted by **IEEE EMBC 2025**.
 
 # Publications and Patents
@@ -33,13 +36,27 @@ My current work focuses on clinically meaningful AI systems that connect model d
 
 2. **Jingyu Fu** (First Author), et al. Video-level Thyroid Ultrasound Diagnosis via Detection, Self-supervised Representation Learning, and Web-based Visualization. **ChinaXiv**, 2026. [[PDF](https://chinaxiv.org/businessFile/202605/202605.00048v1/202605.00048v1.pdf)] [[ChinaXiv:202605.00048v1](https://chinaxiv.org/)]
 
-3. L. Shang, Y. Huang, X. Feng, **Jingyu Fu**, et al. A Pathology Foundation Model-Based Dual-Probability Framework for Risk Stratification and Clinical Triage of Cytologically Indeterminate Thyroid Nodules. Revised and resubmitted to **Modern Pathology** (MODPATH-D-26-00161), 2026.
+3. W. Wang, **Jingyu Fu**, H. Lai. 基于手机直流分量校准的非接触式血氧监测方法及系统 [Method and system for non-contact SpO2 monitoring based on smartphone DC component calibration]. Chinese invention patent, **ZL 2025 1 1080860.5 / CN120585325B**, filed Aug. 4, 2025, granted Nov. 11, 2025. [[Google Patents](https://patents.google.com/patent/CN120585325B/zh)] [[CNIPA Public Service](https://ggfw.cnipa.gov.cn/)]
 
-4. W. Wang, **Jingyu Fu**, H. Lai. 基于手机直流分量校准的非接触式血氧监测方法及系统 [Method and system for non-contact SpO2 monitoring based on smartphone DC component calibration]. Chinese invention patent, **ZL 2025 1 1080860.5 / CN120585325B**, filed Aug. 4, 2025, granted Nov. 11, 2025. [[Google Patents](https://patents.google.com/patent/CN120585325B/zh)] [[CNIPA Public Service](https://ggfw.cnipa.gov.cn/)]
+## Manuscript Planned for Submission
 
-5. **Jingyu Fu**, et al. Thyroid ultrasound AI-related invention patent. Patent under review.
+L. Shang†, Y. Huang†, X. Feng, **Jingyu Fu**, et al. A Pathology Foundation Model-Based Dual-Probability Framework for Risk Stratification and Clinical Triage of Cytologically Indeterminate Thyroid Nodules. Manuscript planned for submission to **Communications Medicine**, 2026. † Equal contribution.
 
 # Selected Research
+
+<span class='anchor' id='oral-vision-language-models'></span>
+
+## Vision–language models for multimodal oral diagnosis
+
+**Undergraduate thesis, SUSTech · October 2026 – Present**<br>
+**Research collaboration:** ShanghaiTech University<br>
+**Advisors:** Longxi Zhou, Zhiming Cui
+
+My thesis studies joint oral disease diagnosis from panoramic radiographs and five-view intraoral photographs. I have implemented **Qwen3.5-4B language-side LoRA** baselines for panoramic-only, intraoral-only, and joint six-image report generation, using **LLaMA-Factory, Transformers/PEFT, and Slurm**.
+
+Current analyses compare generated reports with synthetic references through text similarity and disease–tooth factual consistency, including omissions, tooth-association errors, and modality dependence. These are baseline and development analyses, rather than established clinical diagnostic performance.
+
+The planned research directions include specialty-aware supervision under annotator disagreement, cross-modal evidence verification, and learning from unlabeled paired data. These directions remain research objectives rather than completed methods.
 
 <div class='paper-box' id='thyroid-ultrasound'><div class='paper-box-image'><div><div class="badge">Medical Imaging AI</div><img src='images/thyroid_framework.png' alt="Overall framework of the ultrasound thyroid nodule detection and classification system" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -49,7 +66,7 @@ My current work focuses on clinically meaningful AI systems that connect model d
 Developed a YOLOv12 + SimCLR framework for thyroid ultrasound video diagnosis under severe class imbalance. The system integrates lesion detection, representation learning, temporal aggregation, and a Flask + React clinical review workflow.
 
 - Key result: malignant recall up to **90.6%**.
-- Current status: first-author ChinaXiv preprint (**ChinaXiv:202605.00048v1**); invention patent under review.
+- Current status: first-author ChinaXiv preprint (**ChinaXiv:202605.00048v1**).
 - Links: [ChinaXiv PDF](https://chinaxiv.org/businessFile/202605/202605.00048v1/202605.00048v1.pdf).
 </div>
 </div>
@@ -62,7 +79,8 @@ Developed a YOLOv12 + SimCLR framework for thyroid ultrasound video diagnosis un
 Contributed to a foundation-model-based framework for Bethesda III-IV thyroid cytology risk stratification. The project targets clinically challenging indeterminate nodules and emphasizes interpretable, high-confidence risk stratification.
 
 - Key result: AUC **0.948** for thyroid FNA risk stratification.
-- Current status: revised and resubmitted to **Modern Pathology** (MODPATH-D-26-00161).
+- Research period: **September 2025 – September 2026**.
+- Current status: manuscript planned for submission to **Communications Medicine**.
 </div>
 </div>
 
@@ -141,6 +159,9 @@ Designed a multi-regression optimization framework for pregnancy-related risk an
 
 # Honors and Awards
 
+- *2026.12*: Named **SUSTech Student of the Year (2026)**, the sole university-wide recipient, recognizing outstanding all-round achievement.
+- *2026.11*: Received the **University Motto Scholarship — Mingde Series, Grand Prize** at SUSTech.
+- *2026.11*: Received the **BYD Scholarship**, one of **20 university-wide recipients**.
 - *2025.12*: **Zhiren Dean's Award**, the highest honor of Zhiren College, SUSTech; only one recipient in the college.
 - *2025.11*: **First-Class Outstanding Student Scholarship**, SUSTech; comprehensive evaluation ranking **3/259 (Top 1.2%)**.
 - *2025.11*: **Excellent Student Cadre Model**, SUSTech; among 7 university-wide recipients.
@@ -152,26 +173,24 @@ Designed a multi-regression optimization framework for pregnancy-related risk an
 
 # Service and Leadership
 
-- Chair, Academic Affairs Committee, Zhiren College, SUSTech.
+- **Current:** Academic Peer Advisor, SUSTech, providing academic guidance and peer support.
+- **2025–2026:** President, Zhiren Student Development Committee, SUSTech; the organization received an Outstanding Student Organization First Prize.
 - Class Youth League Branch Secretary, SUSTech.
-- Head, Zhiren Chinese Traditional Music Ensemble; recognized as an **Outstanding Student Club Leader**.
-- Peer mentor / senior student advisor, Zhiren College, SUSTech.
+- **2024–2025:** Head, Zhiren Chinese Traditional Music Ensemble; recognized as an **Outstanding Student Club Leader**.
 - Participant in SUSTech outreach and volunteer activities; recognized as an **Outstanding Volunteer** and an outstanding individual in alumni-school outreach.
 
 # Education
 
 - *2023 - Present*, **Southern University of Science and Technology**, Department of Biomedical Engineering, Intelligent Medical Engineering.
-  - Cumulative GPA: **3.84/4.0** (overall rank 13/49)
-  - Academic-year GPA: **3.94/4.0** (major rank 1/49)
-  - Comprehensive evaluation ranking: **3/259** (Top 1.2%)
-  - Junior-year fall GPA: **3.94/4.0**
+  - Cumulative GPA: **3.84/4.0**
+  - Graduate recommendation ranking: **3/49**
   - IELTS: **7.0**
 
 # Internships
 
-- *2026 - Present*, **Heilongjiang Tuomeng Technology Co., Ltd.**, Medical Imaging Research Intern. Working on point cloud-guided longitudinal lung CT registration for anatomically non-corresponding scenarios; representing airway, vascular, and lobar landmarks as semantic point clouds to support landmark matching, inconsistency detection, and deformation-field construction.
+- *July 2026 – Present*, **Heilongjiang Tuomeng Technology Co., Ltd.**, Medical Imaging Research Intern. Working on point cloud-guided longitudinal lung CT registration for anatomically non-corresponding scenarios; representing airway, vascular, and lobar landmarks as semantic point clouds to support landmark matching, inconsistency detection, and deformation-field construction.
 
-- *2026*, **Pervasive Interaction Lab, Tsinghua University**. Reproduced RingTool intelligent ring monitoring framework and completed PyTorch-to-ONNX deployment; reflected on cross-subject generalization limitations in PTT-based blood pressure prediction.
+- *July–November 2025*, **Pervasive Interaction Lab, Tsinghua University**, Research Intern. Reproduced RingTool intelligent ring monitoring framework and completed PyTorch-to-ONNX deployment; reflected on cross-subject generalization limitations in PTT-based blood pressure prediction.
 
 # Contact
 

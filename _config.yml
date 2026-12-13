@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jingyu Fu"
-description              : "Academic homepage of Jingyu Fu, an undergraduate student in Biomedical Engineering at SUSTech, working on medical AI, multimodal medical imaging, pathology foundation models, and contactless physiological sensing."
+description              : "Academic homepage of Jingyu Fu, an undergraduate student in Biomedical Engineering at SUSTech, working on medical imaging and multimodal AI, vision-language models, contactless health monitoring, and physiological time-series analysis."
 repository               : "ElizabethLydia/ElizabethLydia.github.io"
 google_scholar_stats_use_cdn : false
 
