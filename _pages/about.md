@@ -10,11 +10,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an undergraduate student in **Biomedical Engineering (Intelligent Medical Engineering)** at the **Southern University of Science and Technology (SUSTech)**. My research interests focus on **medical imaging and multimodal AI**, **contactless health monitoring**, and **physiological time-series analysis**, including vision–language models, point cloud-guided medical image registration, and pathology foundation models.
+I am an undergraduate student in **Biomedical Engineering (Intelligent Medical Engineering)** at the **Southern University of Science and Technology (SUSTech)**. My research spans **medical imaging and multimodal AI**, **contactless health monitoring**, and **physiological time-series analysis**.
 
-I am currently conducting my undergraduate thesis on vision–language models for joint oral disease diagnosis from panoramic radiographs and intraoral photographs, in collaboration with **ShanghaiTech University**, under the supervision of **Longxi Zhou and Zhiming Cui**. My work connects medical AI model development with reproducible experiments and deployable medical workflows. I have worked on longitudinal lung CT registration, thyroid ultrasound video diagnosis, cytology/pathology risk stratification, smartphone-based physiological sensing, and full-stack medical review platforms.
+I am currently conducting my undergraduate thesis on vision–language models for joint oral disease diagnosis from panoramic radiographs and intraoral photographs, in collaboration with **ShanghaiTech University**, under the supervision of **Longxi Zhou and Zhiming Cui**.
 
-**Research keywords:** Vision–Language Models / Multimodal Medical Imaging / Medical Image Registration / Pathology Foundation Models / Contactless Health Monitoring / Physiological Time-Series Analysis
+**Research Interests:** Vision–Language Models · Multimodal Medical Imaging · Medical Image Registration · Pathology Foundation Models · Contactless Health Monitoring · Physiological Time-Series Analysis
 
 # News
 
@@ -24,11 +24,17 @@ I am currently conducting my undergraduate thesis on vision–language models fo
 - *2026.10*: Started my undergraduate thesis on multimodal oral diagnosis with vision–language models, in collaboration with **ShanghaiTech University**.
 - *2026.07*: Started medical imaging research internship at **Heilongjiang Tuomeng Technology Co., Ltd.**, working on point cloud-guided longitudinal lung CT registration for anatomically non-corresponding scenarios.
 - *2026.05*: A first-author paper entitled "Video-level Thyroid Ultrasound Diagnosis via Detection, Self-supervised Representation Learning, and Web-based Visualization" has been released on **ChinaXiv** (**ChinaXiv:202605.00048v1**).
+
+<details markdown="1">
+<summary>Earlier news (2025 and earlier)</summary>
+
 - *2025.12*: Received the **Zhiren Dean's Award**, the highest honor of Zhiren College, SUSTech.
 - *2025.11*: Received the **First-Class Outstanding Student Scholarship** at SUSTech.
 - *2025.11*: Named **Excellent Student Cadre Model** at SUSTech, among 7 university-wide recipients.
 - *2025.11*: Granted a Chinese invention patent as first student inventor for non-contact SpO2 monitoring based on smartphone DC calibration.
 - *2025*: Paper on smartphone dual-camera blood pressure screening accepted by **IEEE EMBC 2025**.
+
+</details>
 
 # Publications and Patents
 
@@ -44,19 +50,19 @@ L. Shang†, Y. Huang†, X. Feng, **Jingyu Fu**, et al. A Pathology Foundation 
 
 # Selected Research
 
+## Topic 1 · Medical Vision–Language Models
+
 <span class='anchor' id='oral-vision-language-models'></span>
 
-## Vision–language models for multimodal oral diagnosis
+### Vision–language models for multimodal oral diagnosis
 
 **Undergraduate thesis, SUSTech · October 2026 – Present**<br>
 **Research collaboration:** ShanghaiTech University<br>
 **Advisors:** Longxi Zhou, Zhiming Cui
 
-My thesis studies joint oral disease diagnosis from panoramic radiographs and five-view intraoral photographs. I have implemented **Qwen3.5-4B language-side LoRA** baselines for panoramic-only, intraoral-only, and joint six-image report generation, using **LLaMA-Factory, Transformers/PEFT, and Slurm**.
+My undergraduate thesis investigates how vision–language models can integrate panoramic radiographs and intraoral photographs for multimodal oral disease diagnosis. The research explores complementary imaging evidence, differences in clinical annotations, and the reliability of generated diagnostic descriptions.
 
-Current analyses compare generated reports with synthetic references through text similarity and disease–tooth factual consistency, including omissions, tooth-association errors, and modality dependence. These are baseline and development analyses, rather than established clinical diagnostic performance.
-
-The planned research directions include specialty-aware supervision under annotator disagreement, cross-modal evidence verification, and learning from unlabeled paired data. These directions remain research objectives rather than completed methods.
+## Topic 2 · Medical Image Analysis & Pathology AI
 
 <div class='paper-box' id='thyroid-ultrasound'><div class='paper-box-image'><div><div class="badge">Medical Imaging AI</div><img src='images/thyroid_framework.png' alt="Overall framework of the ultrasound thyroid nodule detection and classification system" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -83,6 +89,8 @@ Contributed to a foundation-model-based framework for Bethesda III-IV thyroid cy
 - Current status: manuscript planned for submission to **Communications Medicine**.
 </div>
 </div>
+
+## Topic 3 · Contactless Health Monitoring & Physiological Signals
 
 <div class='paper-box' id='blood-pressure-sensing'><div class='paper-box-image'><div><div class="badge">Physiological Sensing</div><img src='images/ptt_bp_framework.png' alt="Pipeline for smartphone dual-camera blood pressure screening" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -175,9 +183,7 @@ Designed a multi-regression optimization framework for pregnancy-related risk an
 
 - **Current:** Academic Peer Advisor, SUSTech, providing academic guidance and peer support.
 - **2025–2026:** President, Zhiren Student Development Committee, SUSTech; the organization received an Outstanding Student Organization First Prize.
-- Class Youth League Branch Secretary, SUSTech.
 - **2024–2025:** Head, Zhiren Chinese Traditional Music Ensemble; recognized as an **Outstanding Student Club Leader**.
-- Participant in SUSTech outreach and volunteer activities; recognized as an **Outstanding Volunteer** and an outstanding individual in alumni-school outreach.
 
 # Education
 
